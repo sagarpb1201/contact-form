@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Contact form</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="form__container">
+      <h1 class="form__title">Contact Us</h1>
+      <form class="form__main" id="contact-form" novalidate>
+        <div class="form__name-container">
+          <div class="field__group">
+            <label for="first-name">
+              First Name <span class="asterisks">*</span>
+            </label>
+            <input type="text" name="first-name" id="first-name" />
+            <span class="form-error">This field is required</span>
+          </div>
+          <div class="field__group">
+            <label for="last-name">
+              Last Name <span class="asterisks">*</span>
+            </label>
+            <input type="text" name="last-name" id="last-name" />
+            <span class="form-error">This field is required</span>
+          </div>
+        </div>
+
+        <div class="field__group">
+          <label for="email-address">
+            Email Address <span class="asterisks">*</span>
+          </label>
+          <input
+            type="email"
+            name="email-address"
+            id="email-address"
+            required
+          />
+          <span class="form-error">Please enter a valid email address</span>
+        </div>
+
+        <div class="field__group query-group-container">
+          <label> Query Type <span class="asterisks">*</span> </label>
+          <div class="radio-group">
+            <section class="form__radio-container">
+              <input
+                type="radio"
+                name="query"
+                id="general-enquiry"
+                value="general"
+              />
+              <label for="general-enquiry"> General Enquiry </label>
+            </section>
+            <section class="form__radio-container">
+              <input
+                type="radio"
+                name="query"
+                id="support-request"
+                value="support"
+              />
+              <label for="support-request"> Support Request </label>
+            </section>
+          </div>
+          <span class="form-error">Please select a query type</span>
+        </div>
+
+        <div class="field__group">
+          <label for="message">
+            Message <span class="asterisks">*</span>
+          </label>
+          <textarea name="message" id="message" rows="5"></textarea>
+          <span class="form-error">This field is required</span>
+        </div>
+
+        <div class="field__group consent-group-container">
+          <section class="form__consent">
+            <input type="checkbox" name="consent" id="consent" />
+            <label for="consent">
+              I consent to being contacted by the team
+              <span class="asterisks">*</span>
+            </label>
+          </section>
+          <span class="form-error">
+            To submit this form, please consent to being contacted
+          </span>
+        </div>
+
+        <button class="form__submit-btn">Submit</button>
+      </form>
+    </main>
+
+    <section
+      class="toast-container"
+      id="success-toast"
+      role="alert"
+      aria-live="assertive"
+    >
+      <div class="toast-header">
+        <img src="./assets/images/icon-success-check.svg" alt="" />
+        <h3>Message Sent!</h3>
+      </div>
+      <p>Thanks for completing the form. We'll be in touch soon!</p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
